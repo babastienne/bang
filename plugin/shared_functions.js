@@ -35,7 +35,7 @@ function contains_possible_bang(search, callback){
             else if(words[0] ==  ""){
                rpl = word + space; 
             }
-            s = search.replace(rpl, "");
+            s = search.replace(rpl, "").trim();
             b = true;
             bang = word;
             }
